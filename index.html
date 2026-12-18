@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="id" data-surface="paper" data-rhythm="editorial" data-exp="full">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alwi Arfan Solin | Software Developer</title>
+  <meta name="description" content="Alwi Arfan Solin, software developer di Bandar Lampung. Berfokus pada backend, basis data relasional, dan machine learning.">
+  <meta property="og:title" content="Alwi Arfan Solin | Software Developer">
+  <meta property="og:description" content="Backend, basis data relasional, dan machine learning. Bandar Lampung, Indonesia.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/profile.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23241A14'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='28' fill='%23C9A24A'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- =====================================================================
+       PUSAT DATA KONTEN (EDIT DI SINI)
+       Ubah teks, tambah pengalaman kerja di `experience`, atau tambah karya
+       baru di `projects` tanpa perlu menyentuh HTML maupun CSS di bawah.
+       ===================================================================== -->
+  <script>
+    window.PORTFOLIO_DATA = {
+      profile: {
+        name: "Alwi Arfan Solin",
+        role: "Software Developer",
+        location: "Bandar Lampung, Indonesia",
+        timezoneLabel: "Bandar Lampung",
+        photo: "assets/profile.jpg",
+        photoAlt: "Foto potret Alwi Arfan Solin",
+        thesis: "Saya membangun bagian sistem yang bekerja di balik layar, supaya produk yang dipakai orang sehari-hari tetap rapi dan bisa diandalkan.",
+        summary: "Lulusan Teknik Informatika ITERA yang berfokus pada pengembangan backend, perancangan basis data relasional, dan pengolahan data menjadi informasi yang terukur.",
+        ctaPrimary: { label: "Sapa lewat email", href: "#kontak" },
+        ctaSecondary: { label: "Kenali cara kerja saya", href: "#tentang" },
+        apiEndpoint: "/api/v1/alwi",
+        apiRecord: {
+          nama: "Alwi Arfan Solin",
+          basis: "Bandar Lampung (WIB)",
+          studi: "S1 Teknik Informatika, ITERA",
+          fokus: [
+            "Backend & REST API",
+            "Database Relasional",
+            "Analisis Data & ML"
+          ],
+          tautan: {
+            linkedin: "in/alwi-arfan-solin",
+            github: "github.com/alwiarfan"
+          }
+        }
+      },
+
+      about: {
+        pullLine: "Banyak masalah teknis selesai lebih cepat ketika alurnya dipetakan dengan tenang sebelum baris kode pertama ditulis.",
+        bio: "Saya senang berada di titik temu antara kebutuhan manusia dan detail teknis yang membuatnya berjalan. Saat menghadapi masalah yang belum terstruktur, saya memulainya dari menyepakati alur data, membangun bagian paling krusial terlebih dahulu, lalu menguji apakah sistemnya benar-benar memudahkan penggunanya.",
+        pillarsTitle: "Yang Saya Kerjakan",
+        pillars: [
+          {
+            title: "Backend & REST API",
+            description: "Merancang endpoint yang konsisten, autentikasi berbasis JWT, serta dokumentasi API di Swagger agar integrasi antar-tim berjalan tanpa hambatan."
+          },
+          {
+            title: "Data & Machine Learning",
+            description: "Menata skema database relasional (PostgreSQL, SQL) dan mengolah data aktivitas menjadi model prediktif yang dievaluasi secara statistik."
+          },
+          {
+            title: "Koordinasi Proyek",
+            description: "Menerjemahkan kebutuhan lapangan menjadi pembagian kerja tim yang jelas, menjaga jadwal pengerjaan, hingga sistem siap diserahterimakan."
+          }
+        ]
+      },
+
+      /* Untuk menambah pekerjaan baru, salin satu objek {...} ke urutan paling atas array `experience`. */
+      experience: [
+        {
+          endpoint: "GET /perjalanan/aegis-ultima",
+          period: "2025 · Magang",
+          role: "Backend Developer",
+          organization: "PT Aegis Ultima Teknologi",
+          stack: "C# · REST API · JWT Authentication · Swagger",
+          primary: true,
+          oneLiner: "Mengembangkan REST API 5 modul inti HRD (autentikasi, karyawan, cuti, presensi, payroll) dengan C#, JWT, dan dokumentasi Swagger.",
+          problem: "Kebutuhan administrasi HRD seperti data karyawan, cuti, presensi, dan penggajian memerlukan satu layanan backend yang terpusat.",
+          built: "Merancang REST API bersama satu rekan untuk 5 modul inti (autentikasi, karyawan, cuti, presensi, payroll) dengan proteksi token JWT.",
+          outcome: "Seluruh endpoint terdokumentasi interaktif di Swagger sehingga pengujian dan integrasi frontend mengacu pada kontrak data yang jelas.",
+          image: "assets/HRD.jpg",
+          imageAlt: "Sesi evaluasi pengembangan sistem HRD di PT Aegis Ultima Teknologi",
+          imageCropClass: "media-crop-hrd"
+        },
+        {
+          endpoint: "GET /perjalanan/way-galih",
+          period: "2024 · Tim 7 Orang",
+          role: "Project Manager",
+          organization: "Website Desa Way Galih",
+          stack: "Koordinasi Tim · Pemetaan Kebutuhan · Autentikasi & Basis Data",
+          primary: false,
+          oneLiner: "Memimpin tim 7 orang membangun portal informasi desa, forum diskusi warga, video tutorial, dan sistem login berbasis database.",
+          problem: "Perangkat desa membutuhkan media informasi resmi, panduan warga, dan forum diskusi yang terhubung dengan akun pengguna.",
+          built: "Mengatur pembagian kerja tim 7 orang dari perencanaan hingga implementasi portal desa, forum warga, video tutorial, dan login database.",
+          outcome: "Website selesai sesuai ruang lingkup dan diserahterimakan langsung bersama perangkat Desa Way Galih."
+        }
+      ],
+
+      education: [
+        {
+          institution: "Institut Teknologi Sumatera (ITERA)",
+          degree: "Sarjana Teknik Informatika (S1)",
+          period: "2022 – 2026",
+          gpa: "IPK 3.49",
+          note: "Tugas akhir meneliti prediksi tingkat stres mahasiswa berbasis data aktivitas harian dengan algoritma machine learning (pembimbing: Martin C. T. Manullang, Ph.D.)."
+        }
+      ],
+
+      /* `layout` tersedia dalam 3 pilihan: "featured" (sorotan besar), "split" (2 kolom gambar+teks), atau "compact" (baris tipografi ringkas). */
+      projects: [
+        {
+          layout: "featured",
+          tag: "SOROTAN · TUGAS AKHIR 2026",
+          title: "Prediksi Tingkat Stres Mahasiswa",
+          summary: "Meneliti apakah data aktivitas harian, interaksi sosial, beban akademik, dan faktor ekonomi dapat memprediksi skor stres mahasiswa berdasarkan instrumen PSS-10.",
+          detail: "Meliputi pembersihan data, uji statistik, perbandingan empat algoritma regresi (Random Forest, SVR, LightGBM, dan XGBoost), serta penyajian model ke dalam antarmuka web interaktif.",
+          stack: "Python · scikit-learn · XGBoost · LightGBM · SVR · Random Forest",
+          image: "assets/stress.jpg",
+          imageAlt: "Antarmuka aplikasi web Prediksi Tingkat Stres Mahasiswa"
+        },
+        {
+          layout: "split",
+          tag: "APLIKASI WEB · FULLSTACK",
+          title: "SakuBijak",
+          summary: "Aplikasi pencatatan keuangan pribadi untuk memantau pengeluaran bulanan, mengelompokkan kategori transaksi, dan membaca ringkasan arus kas harian.",
+          stack: "Python · Pyramid · PostgreSQL · React · MUI",
+          image: "assets/Sakubijak.jpg",
+          imageAlt: "Tampilan dashboard aplikasi SakuBijak"
+        },
+        {
+          layout: "compact",
+          tag: "KATALOG WEB · MANDIRI",
+          title: "TOGA Desa Kandang Besi",
+          summary: "Menyusun struktur informasi tanaman obat keluarga bagi warga Desa Kandang Besi dan membangun antarmuka statis yang ringan diakses dari perangkat seluler.",
+          stack: "HTML · CSS · Struktur Konten"
+        }
+      ],
+
+      skills: [
+        {
+          tier: "Frontier",
+          label: "Lapisan Eksplorasi · Sedang Diperdalam",
+          headline: "Machine Learning Terapan & Arsitektur Layanan Backend",
+          featured: true,
+          items: ["scikit-learn", "XGBoost", "LightGBM", "SVR & Random Forest", "Desain Kontrak API"]
+        },
+        {
+          tier: "Service & UI",
+          label: "Lapisan Aplikasi & Antarmuka",
+          featured: false,
+          items: ["REST API", "JWT Authentication", "Swagger / OpenAPI", "Python Pyramid", "React", "Material UI (MUI)"]
+        },
+        {
+          tier: "Persistence",
+          label: "Lapisan Data & Penyimpanan",
+          featured: false,
+          items: ["PostgreSQL", "Pemodelan Basis Data Relasional", "Pembersihan Data", "Analisis Statistik"]
+        },
+        {
+          tier: "Bedrock",
+          label: "Fondasi Bahasa & Cara Kerja",
+          featured: false,
+          items: ["Python", "C#", "SQL", "JavaScript", "HTML & CSS", "Git", "Koordinasi Proyek"]
+        }
+      ],
+
+      contact: {
+        endpoint: "POST /api/v1/alwi/pesan",
+        headline: "Terbuka untuk diskusi posisi engineering, kolaborasi proyek sistem, atau sekadar bertukar pikiran soal backend dan data.",
+        email: "alwiarfansolin@gmail.com",
+        emailSubject: "Halo Alwi",
+        phoneDisplay: "+62 853 6122 5079",
+        phoneHref: "tel:+6285361225079",
+        links: [
+          {
+            label: "LinkedIn",
+            text: "in/alwi-arfan-solin",
+            href: "https://www.linkedin.com/in/alwi-arfan-solin-b50500253"
+          },
+          {
+            label: "GitHub",
+            text: "github.com/alwiarfan",
+            href: "https://github.com/alwiarfan"
+          }
+        ],
+        copyright: "© 2026 Alwi Arfan Solin",
+        colophon: "Dibangun ringan dengan HTML, CSS, dan JavaScript murni"
+      }
+    };
+  </script>
+
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="nav-brand">Alwi Arfan Solin</a>
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="#tentang">Tentang</a>
+        <a href="#perjalanan">Perjalanan</a>
+        <a href="#karya">Karya</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="section-hero">
+      <div class="container hero-grid" id="hero-mount"></div>
+    </section>
+
+    <section id="tentang" class="section-about">
+      <div class="container editorial-grid" id="about-mount"></div>
+    </section>
+
+    <section class="dark-band" aria-labelledby="pillars-heading">
+      <div class="container" id="pillars-mount"></div>
+    </section>
+
+    <section id="perjalanan" class="section-block">
+      <div class="container">
+        <div class="editorial-grid" id="experience-mount"></div>
+        <div class="editorial-grid sub-divider" id="education-mount"></div>
+      </div>
+    </section>
+
+    <section id="karya" class="section-works">
+      <div class="container editorial-grid" id="projects-mount"></div>
+    </section>
+
+    <section id="keahlian" class="section-block">
+      <div class="container editorial-grid" id="skills-mount"></div>
+    </section>
+  </main>
+
+  <footer id="kontak" class="site-footer">
+    <div class="container editorial-grid" id="contact-mount"></div>
+  </footer>
+
+  <!-- Floating Tweak Panel (bottom-right) -->
+  <aside class="tweak-dock" aria-label="Pengaturan tampilan">
+    <button type="button" class="tweak-toggle" id="tweak-toggle" aria-expanded="false" aria-controls="tweak-panel">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+        <circle cx="5" cy="4" r="1.8" fill="currentColor"/>
+        <circle cx="11" cy="8" r="1.8" fill="currentColor"/>
+        <circle cx="7" cy="12" r="1.8" fill="currentColor"/>
+      </svg>
+      <span>Tampilan</span>
+    </button>
+    <div class="tweak-panel" id="tweak-panel" hidden>
+      <div class="tweak-head">
+        <span class="mono-label">SESUAIKAN BACAAN</span>
+      </div>
+      <div class="tweak-row">
+        <span class="tweak-label">Suasana</span>
+        <div class="tweak-choices" role="group" aria-label="Suasana warna">
+          <button type="button" data-tweak="surface" data-val="paper" aria-pressed="true">Kertas</button>
+          <button type="button" data-tweak="surface" data-val="night" aria-pressed="false">Malam</button>
+        </div>
+      </div>
+      <div class="tweak-row">
+        <span class="tweak-label">Jarak</span>
+        <div class="tweak-choices" role="group" aria-label="Kepadatan jarak">
+          <button type="button" data-tweak="rhythm" data-val="editorial" aria-pressed="true">Lega</button>
+          <button type="button" data-tweak="rhythm" data-val="compact" aria-pressed="false">Ringkas</button>
+        </div>
+      </div>
+      <div class="tweak-row">
+        <span class="tweak-label">Riwayat</span>
+        <div class="tweak-choices" role="group" aria-label="Detail pengalaman">
+          <button type="button" data-tweak="exp" data-val="full" aria-pressed="true">Lengkap</button>
+          <button type="button" data-tweak="exp" data-val="brief" aria-pressed="false">1 Baris</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
